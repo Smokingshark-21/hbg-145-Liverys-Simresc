@@ -1,0 +1,16 @@
+{
+  "dependencies": [],
+  "content_type": "AIRCRAFT",
+  "title": "H145 Liveries SimRESC-Stationen",
+  "manufacturer": "Airbus",
+  "creator": "Smokingshark",
+  "package_version": "1.6.0",
+  "minimum_game_version": "1.32.7",
+  "release_notes": {
+    "neutral": {
+      "LastUpdate": "",
+      "OlderHistory": ""
+    }
+  },
+  "total_package_size": "00000000005378465100"
+}

@@ -1,0 +1,57 @@
+{
+	"Commands": [
+		{
+			"Name": "H145_RADOME",
+			"Value": 1
+		},
+		{
+			"Name": "H145_HISL",
+			"Value": 1
+		},
+		{
+			"Name": "H145_FLOATS",
+			"Value": 0
+		},
+		{
+			"Name": "H145_LONG_SKID",
+			"Value": 0
+		},
+		{
+			"Name": "H145_SNOWSKI",
+			"Value": 0
+		},
+		{
+			"Name": "H145_SKIDSETTLINGPREVENTERS",
+			"Value": 0
+		},
+		{
+			"Name": "H145_SKIDSTRUTCAPS",
+			"Value": 1
+		},
+		{
+			"Name": "H145_CHIN_WINDOW_PLATES",
+			"Value": 1
+		},
+		{
+			"Name": "H145_WSPS_TOP",
+			"Value": 0
+		},
+		{
+			"Name": "H145_WSPS_BOTTOM",
+			"Value": 0
+		},
+		{
+			"Name": "H145_WSPS_SKIDS",
+			"Value": 0
+		},
+		{
+			"Name": "H145_HOIST",
+			"Value": 0
+		},
+		{
+			"Name": "H145_CARGOHOOK",
+			"Value": 0
+		}
+	],
+	"CrewTitle": "H145 SimRESC 004 ADAC Luftrettung Christoph 8 D-HXAB Crew"
+}
