@@ -5,5 +5,7 @@ Basis: HPG Airbus H145 Action Pack und HPG PaintKit (Hype Performance Group).
 ADAC-Lackierungen: auf Grundlage der Liveries von Revyn112, Kennungen und Beschriftung geaendert.
 Stationspatches: DRF-Luftrettung-Shop, luftrettung.adac.de, rth.info (Rechte bei den jeweiligen Inhabern).
 Stationen mit anderem Originalmuster (H135, MD900, AW109, Bell 429, NH90 usw.) tragen hier die Farben ihres Betreibers auf der H145.
-Kennungen: letzte Sichtungen laut rth.info, Stand Dezember 2026. Maschinen wechseln in der Realitaet.
+Kennungen: letzte Sichtungen laut rth.info, Stand 19.12.2026. Maschinen wechseln in der Realitaet.
+Lackierungen: nach Fotos auf rth.info vermessen und selbst gezeichnet, keine Fotos im Paket. Das Foto zeigt oft eine Schwestermaschine
+des Betreibers, deshalb koennen Einzelheiten abweichen. Ohne passendes Foto: Martin 3 (HB-ZZW), Medicopter 117, Christophorus 99, Alpin 2.
 Kein offizielles Produkt von SimRESC, HPG oder den Luftrettungsbetreibern.
